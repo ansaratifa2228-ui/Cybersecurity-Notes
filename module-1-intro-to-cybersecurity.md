@@ -31,7 +31,8 @@
   1. First we block the hacker's IP address and connection.
   2. Next we Slow down how fast the admin page can get opened.
   3. Turned on the protection.
-- ## Learned: Watching alerts helps catch and stop attacks early.
+- ## Learned:
+  1. Watching alerts helps catch and stop attacks early.
 
 
 ## Learnt overall: 
